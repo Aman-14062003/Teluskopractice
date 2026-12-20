@@ -1,2 +1,4 @@
 1. Add Student
 2. View Student
+3. Register Student
+4. Update Student
